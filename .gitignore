@@ -1,0 +1,11 @@
+# Ignore large data files
+data/*.csv
+
+# Ignore R environment files
+.Rhistory
+.RData
+.Rproj.user/
+
+# Ignore API keys if any
+secrets.R
+api_keys.R
